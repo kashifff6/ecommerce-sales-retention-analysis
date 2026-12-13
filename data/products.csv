@@ -1,0 +1,421 @@
+product_id,category
+P0000,Beauty & Personal Care
+P0001,Home & Kitchen
+P0002,Sports & Fitness
+P0003,Fashion
+P0004,Home & Kitchen
+P0005,Books
+P0006,Fashion
+P0007,Home & Kitchen
+P0008,Home & Kitchen
+P0009,Fashion
+P0010,Electronics
+P0011,Electronics
+P0012,Beauty & Personal Care
+P0013,Home & Kitchen
+P0014,Grocery
+P0015,Fashion
+P0016,Electronics
+P0017,Home & Kitchen
+P0018,Electronics
+P0019,Fashion
+P0020,Beauty & Personal Care
+P0021,Home & Kitchen
+P0022,Fashion
+P0023,Books
+P0024,Fashion
+P0025,Fashion
+P0026,Fashion
+P0027,Grocery
+P0028,Fashion
+P0029,Fashion
+P0030,Fashion
+P0031,Beauty & Personal Care
+P0032,Fashion
+P0033,Fashion
+P0034,Home & Kitchen
+P0035,Books
+P0036,Beauty & Personal Care
+P0037,Home & Kitchen
+P0038,Grocery
+P0039,Fashion
+P0040,Home & Kitchen
+P0041,Fashion
+P0042,Home & Kitchen
+P0043,Home & Kitchen
+P0044,Books
+P0045,Home & Kitchen
+P0046,Electronics
+P0047,Grocery
+P0048,Fashion
+P0049,Fashion
+P0050,Grocery
+P0051,Beauty & Personal Care
+P0052,Grocery
+P0053,Fashion
+P0054,Electronics
+P0055,Home & Kitchen
+P0056,Fashion
+P0057,Books
+P0058,Fashion
+P0059,Electronics
+P0060,Home & Kitchen
+P0061,Fashion
+P0062,Fashion
+P0063,Fashion
+P0064,Fashion
+P0065,Home & Kitchen
+P0066,Home & Kitchen
+P0067,Home & Kitchen
+P0068,Beauty & Personal Care
+P0069,Electronics
+P0070,Electronics
+P0071,Grocery
+P0072,Fashion
+P0073,Sports & Fitness
+P0074,Electronics
+P0075,Beauty & Personal Care
+P0076,Beauty & Personal Care
+P0077,Home & Kitchen
+P0078,Fashion
+P0079,Sports & Fitness
+P0080,Beauty & Personal Care
+P0081,Beauty & Personal Care
+P0082,Grocery
+P0083,Electronics
+P0084,Books
+P0085,Grocery
+P0086,Grocery
+P0087,Fashion
+P0088,Sports & Fitness
+P0089,Electronics
+P0090,Beauty & Personal Care
+P0091,Beauty & Personal Care
+P0092,Home & Kitchen
+P0093,Fashion
+P0094,Fashion
+P0095,Fashion
+P0096,Electronics
+P0097,Fashion
+P0098,Home & Kitchen
+P0099,Home & Kitchen
+P0100,Home & Kitchen
+P0101,Books
+P0102,Electronics
+P0103,Sports & Fitness
+P0104,Fashion
+P0105,Fashion
+P0106,Fashion
+P0107,Sports & Fitness
+P0108,Home & Kitchen
+P0109,Fashion
+P0110,Grocery
+P0111,Home & Kitchen
+P0112,Beauty & Personal Care
+P0113,Fashion
+P0114,Fashion
+P0115,Fashion
+P0116,Fashion
+P0117,Grocery
+P0118,Electronics
+P0119,Electronics
+P0120,Fashion
+P0121,Beauty & Personal Care
+P0122,Fashion
+P0123,Fashion
+P0124,Electronics
+P0125,Sports & Fitness
+P0126,Books
+P0127,Beauty & Personal Care
+P0128,Books
+P0129,Sports & Fitness
+P0130,Fashion
+P0131,Books
+P0132,Electronics
+P0133,Grocery
+P0134,Home & Kitchen
+P0135,Books
+P0136,Home & Kitchen
+P0137,Fashion
+P0138,Beauty & Personal Care
+P0139,Fashion
+P0140,Beauty & Personal Care
+P0141,Electronics
+P0142,Sports & Fitness
+P0143,Fashion
+P0144,Beauty & Personal Care
+P0145,Sports & Fitness
+P0146,Beauty & Personal Care
+P0147,Home & Kitchen
+P0148,Home & Kitchen
+P0149,Home & Kitchen
+P0150,Electronics
+P0151,Books
+P0152,Grocery
+P0153,Books
+P0154,Grocery
+P0155,Sports & Fitness
+P0156,Fashion
+P0157,Fashion
+P0158,Home & Kitchen
+P0159,Electronics
+P0160,Electronics
+P0161,Electronics
+P0162,Home & Kitchen
+P0163,Home & Kitchen
+P0164,Electronics
+P0165,Fashion
+P0166,Books
+P0167,Home & Kitchen
+P0168,Books
+P0169,Fashion
+P0170,Home & Kitchen
+P0171,Fashion
+P0172,Grocery
+P0173,Grocery
+P0174,Fashion
+P0175,Electronics
+P0176,Electronics
+P0177,Fashion
+P0178,Beauty & Personal Care
+P0179,Fashion
+P0180,Fashion
+P0181,Fashion
+P0182,Books
+P0183,Electronics
+P0184,Electronics
+P0185,Electronics
+P0186,Electronics
+P0187,Fashion
+P0188,Books
+P0189,Grocery
+P0190,Fashion
+P0191,Fashion
+P0192,Fashion
+P0193,Electronics
+P0194,Sports & Fitness
+P0195,Home & Kitchen
+P0196,Fashion
+P0197,Fashion
+P0198,Fashion
+P0199,Electronics
+P0200,Beauty & Personal Care
+P0201,Beauty & Personal Care
+P0202,Electronics
+P0203,Fashion
+P0204,Sports & Fitness
+P0205,Home & Kitchen
+P0206,Fashion
+P0207,Beauty & Personal Care
+P0208,Sports & Fitness
+P0209,Fashion
+P0210,Books
+P0211,Sports & Fitness
+P0212,Fashion
+P0213,Grocery
+P0214,Fashion
+P0215,Electronics
+P0216,Books
+P0217,Fashion
+P0218,Fashion
+P0219,Beauty & Personal Care
+P0220,Home & Kitchen
+P0221,Electronics
+P0222,Sports & Fitness
+P0223,Electronics
+P0224,Fashion
+P0225,Beauty & Personal Care
+P0226,Books
+P0227,Home & Kitchen
+P0228,Home & Kitchen
+P0229,Grocery
+P0230,Fashion
+P0231,Home & Kitchen
+P0232,Beauty & Personal Care
+P0233,Grocery
+P0234,Books
+P0235,Electronics
+P0236,Books
+P0237,Beauty & Personal Care
+P0238,Books
+P0239,Electronics
+P0240,Grocery
+P0241,Books
+P0242,Sports & Fitness
+P0243,Grocery
+P0244,Electronics
+P0245,Books
+P0246,Beauty & Personal Care
+P0247,Beauty & Personal Care
+P0248,Fashion
+P0249,Fashion
+P0250,Beauty & Personal Care
+P0251,Fashion
+P0252,Grocery
+P0253,Beauty & Personal Care
+P0254,Fashion
+P0255,Electronics
+P0256,Fashion
+P0257,Fashion
+P0258,Fashion
+P0259,Home & Kitchen
+P0260,Books
+P0261,Grocery
+P0262,Beauty & Personal Care
+P0263,Home & Kitchen
+P0264,Fashion
+P0265,Sports & Fitness
+P0266,Fashion
+P0267,Beauty & Personal Care
+P0268,Books
+P0269,Electronics
+P0270,Beauty & Personal Care
+P0271,Grocery
+P0272,Beauty & Personal Care
+P0273,Home & Kitchen
+P0274,Fashion
+P0275,Electronics
+P0276,Fashion
+P0277,Grocery
+P0278,Fashion
+P0279,Fashion
+P0280,Fashion
+P0281,Home & Kitchen
+P0282,Fashion
+P0283,Electronics
+P0284,Fashion
+P0285,Grocery
+P0286,Fashion
+P0287,Fashion
+P0288,Beauty & Personal Care
+P0289,Electronics
+P0290,Sports & Fitness
+P0291,Home & Kitchen
+P0292,Home & Kitchen
+P0293,Electronics
+P0294,Electronics
+P0295,Sports & Fitness
+P0296,Fashion
+P0297,Home & Kitchen
+P0298,Home & Kitchen
+P0299,Electronics
+P0300,Beauty & Personal Care
+P0301,Home & Kitchen
+P0302,Grocery
+P0303,Electronics
+P0304,Fashion
+P0305,Fashion
+P0306,Fashion
+P0307,Grocery
+P0308,Home & Kitchen
+P0309,Fashion
+P0310,Fashion
+P0311,Home & Kitchen
+P0312,Fashion
+P0313,Electronics
+P0314,Beauty & Personal Care
+P0315,Beauty & Personal Care
+P0316,Electronics
+P0317,Home & Kitchen
+P0318,Home & Kitchen
+P0319,Beauty & Personal Care
+P0320,Electronics
+P0321,Books
+P0322,Home & Kitchen
+P0323,Fashion
+P0324,Home & Kitchen
+P0325,Home & Kitchen
+P0326,Sports & Fitness
+P0327,Beauty & Personal Care
+P0328,Fashion
+P0329,Electronics
+P0330,Fashion
+P0331,Fashion
+P0332,Beauty & Personal Care
+P0333,Beauty & Personal Care
+P0334,Fashion
+P0335,Sports & Fitness
+P0336,Grocery
+P0337,Home & Kitchen
+P0338,Home & Kitchen
+P0339,Electronics
+P0340,Sports & Fitness
+P0341,Electronics
+P0342,Beauty & Personal Care
+P0343,Beauty & Personal Care
+P0344,Fashion
+P0345,Electronics
+P0346,Beauty & Personal Care
+P0347,Fashion
+P0348,Electronics
+P0349,Grocery
+P0350,Home & Kitchen
+P0351,Beauty & Personal Care
+P0352,Fashion
+P0353,Electronics
+P0354,Electronics
+P0355,Fashion
+P0356,Electronics
+P0357,Grocery
+P0358,Fashion
+P0359,Electronics
+P0360,Sports & Fitness
+P0361,Books
+P0362,Grocery
+P0363,Fashion
+P0364,Electronics
+P0365,Books
+P0366,Sports & Fitness
+P0367,Fashion
+P0368,Grocery
+P0369,Books
+P0370,Fashion
+P0371,Beauty & Personal Care
+P0372,Electronics
+P0373,Fashion
+P0374,Fashion
+P0375,Fashion
+P0376,Fashion
+P0377,Beauty & Personal Care
+P0378,Sports & Fitness
+P0379,Fashion
+P0380,Fashion
+P0381,Beauty & Personal Care
+P0382,Electronics
+P0383,Fashion
+P0384,Fashion
+P0385,Home & Kitchen
+P0386,Grocery
+P0387,Home & Kitchen
+P0388,Beauty & Personal Care
+P0389,Books
+P0390,Grocery
+P0391,Beauty & Personal Care
+P0392,Fashion
+P0393,Electronics
+P0394,Electronics
+P0395,Electronics
+P0396,Home & Kitchen
+P0397,Home & Kitchen
+P0398,Beauty & Personal Care
+P0399,Electronics
+P0400,Sports & Fitness
+P0401,Electronics
+P0402,Beauty & Personal Care
+P0403,Beauty & Personal Care
+P0404,Home & Kitchen
+P0405,Fashion
+P0406,Beauty & Personal Care
+P0407,Grocery
+P0408,Sports & Fitness
+P0409,Electronics
+P0410,Fashion
+P0411,Books
+P0412,Fashion
+P0413,Beauty & Personal Care
+P0414,Grocery
+P0415,Fashion
+P0416,Electronics
+P0417,Home & Kitchen
+P0418,Fashion
+P0419,Home & Kitchen
